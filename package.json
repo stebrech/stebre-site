@@ -6,9 +6,9 @@
   "version": "3.2.0",
   "type": "module",
   "dependencies": {
-    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-img": "^7.0.0",
-    "@11ty/eleventy-plugin-rss": "^3.0.0",
+    "@11ty/eleventy-plugin-rss": "^4.0.1",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
     "@11ty/gray-matter": "^3.0.0",
     "animate.css": "^4.1.1",
