@@ -56,9 +56,9 @@ templateClass: home
 	<h2 class="sectionTitle">{{ i18n.headings.blog[page.lang] }}</h2>
 	<div class="layout-cards">
 		{% if page.lang === "en" %}
-			{% set posts = collections.stebrech_en_blog | reverse | limit(3) %}
+			{% set posts = collections.blog_en | reverse | limit(3) %}
 		{% else %}
-			{% set posts = collections.stebrech_blog | reverse | limit(3) %}
+			{% set posts = collections.blog_de | reverse | limit(3) %}
 		{% endif %}
 		{% for post in posts %}
 		{% include "includes/previews/post.njk" %}

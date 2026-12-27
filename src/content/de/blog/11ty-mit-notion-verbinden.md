@@ -4,18 +4,12 @@ date: 2023-09-17
 updated: 2024-02-02
 featuredImage: 20230917_11ty-mit-notion-verbinden.png
 description: Für stebre.ch und bisher zwei weiteren Websites habe ich mir etwas neues ausgedacht. Da verwende ich neu den lieb gewonnen Static Site Generator 11ty in Kombination von Notion, einem vielseitigen Content Tool in der Cloud.
-categories:
-  - "[[Posts]]"
-tags:
-  - stebrech_blog
 tags_de:
   - 11ty
   - Markdown
-translations:
-  - en
 ---
 > [!info] Update 2.2.2024
-> Für stebre.ch nutze ich mittlerweile [Obsidian](https://obsidian.md/) zur Erstellung und Verwaltung der Inhalte. Da ich die Notion-Schnittstelle weiterhin für création eliane, [[../projects/familienverein-wahlen|Familienverein Wahlen]] und hoffentlich auch bald für weitere spannende Projekte nutze, pflege ich diese weiter. Mit [[../projects/notion2eleventy|notion2eleventy]] habe ich ein besser konfigurierbares 11ty Plugin gebaut.
+> Für stebre.ch nutze ich mittlerweile [Obsidian](https://obsidian.md/) zur Erstellung und Verwaltung der Inhalte. Da ich die Notion-Schnittstelle weiterhin für création eliane, [Familienverein Wahlen](/projects/familienverein-wahlen) und hoffentlich auch bald für weitere spannende Projekte nutze, pflege ich diese weiter. Mit [notion2eleventy](/projects/notion2eleventy) habe ich ein besser konfigurierbares 11ty Plugin gebaut.
 
 ## Was ist 11ty?
 
@@ -54,7 +48,7 @@ Ich wollte die Inhalte innerhalb des 11ty Repositories haben und als Markdown Fi
 ### fetchContent.js
 
 > [!info] Update 2.2.2024
-> Der im folgenden aufgezeigten Code ist zum Teil überholt. Mit [[../projects/notion2eleventy|notion2eleventy]] habe ich ihn in ein Node Paket überführt.
+> Der im folgenden aufgezeigten Code ist zum Teil überholt. Mit [notion2eleventy](/projects/notion2eleventy) habe ich ihn in ein Node Paket überführt.
 
 Die Konfiguration wie die Markdown-Files heruntergeladen und befüllt werden sollen, habe ich in einer neuen JavaScript-Datei (`fetchContent.js`) vorgenommen.
 

@@ -3,10 +3,6 @@ title: Barrierefreie PDFs – Grundanforderungen
 date: 2017-02-20
 featuredImage: 20170220_barrierefreie-pdfs--grundanforderungen.jpg
 description: Im zweiten Teil dieser Artikelreihe möchte ich die Grundanforderungen eines zugänglichen PDF-Dokuments etwas beleuchten. Der Beitrag soll aufzeigen was gemacht oder beachtet werden muss.
-categories:
-  - "[[Posts]]"
-tags:
-  - stebrech_blog
 tags_de:
   - Barrierefreiheit
   - PDF

@@ -1,12 +1,12 @@
 export default function (eleventyConfig) {
 	// Featured German projects
 	eleventyConfig.addCollection("featuredProjectsDE", (collection) => {
-		return collection.getFilteredByTag("stebrech_projects").filter((item) => item.data.featured);
+		return collection.getFilteredByTag("projects_de").filter((item) => item.data.featured);
 	});
 
 	// Featured English projects
 	eleventyConfig.addCollection("featuredProjectsEN", (collection) => {
-		return collection.getFilteredByTag("stebrech_en_projects").filter((item) => item.data.featured);
+		return collection.getFilteredByTag("projects_en").filter((item) => item.data.featured);
 	});
 
 	// Feed collection for German content
